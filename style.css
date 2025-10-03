@@ -1,0 +1,362 @@
+:root {
+  --p-size: 16px;
+  --p-lh: 24px;
+  --p-fw: 400;
+  --p-ff: "Mulish", sans-serif;
+  --h-size: 32px;
+  --h-lh: 40px;
+  --h-fw: 400;
+  --h-tt: uppercase;
+  --h-ff: "Oswald", sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  min-height: 60px;
+  background-color: #222222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+header ul {
+  display: flex;
+  list-style-type: none;
+  gap: 20px;
+}
+header img {
+  width: 20px;
+  height: 20px;
+}
+header ul li {
+  text-transform: uppercase;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+.container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+.content-page1 {
+  min-height: 862px;
+  background-color: #222222;
+  padding-top: 160px;
+}
+.plus-flex {
+  display: flex;
+  gap: 60px;
+}
+.plus-num {
+  color: #fff;
+  font-weight: 300;
+  font-family: "Oswald", sans-serif;
+  font-size: 48px;
+  line-height: 54px;
+  text-transform: uppercase;
+}
+.plus-text {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+  margin-top: 8px;
+  margin-left: 10px;
+}
+.main-text h1 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 300;
+  font-size: 116px;
+  line-height: 132px;
+  text-transform: uppercase;
+  margin-top: 40px;
+  color: #fff;
+}
+.capture p {
+  color: #fff;
+  font-weight: 400;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  font-size: 20px;
+  line-height: 28px;
+  margin-top: 40px;
+}
+.content-page1-flex {
+  margin-top: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.scroll {
+  display: flex;
+  margin-left: 245px;
+  gap: 8px;
+}
+.scroll p {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+}
+.vera {
+  padding: 0 20px;
+}
+.vera p {
+  color: #fff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  font-family: "Mulish", sans-serif;
+}
+.pic-flex {
+  display: flex;
+  gap: 40px;
+}
+.pic1-div h3 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 40px;
+  text-transform: uppercase;
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+.pic1-div p {
+  font-weight: 400;
+  font-family: "Mulish", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+}
+.pic2-div p {
+  font-weight: 400;
+  font-family: "Mulish", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  margin-bottom: 40px;
+}
+.pic3-div p {
+  font-weight: 400;
+  font-family: "Mulish", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: 40px;
+}
+.content-page2 {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.content-page3 {
+  min-height: 914px;
+  background-color: #222222;
+  padding-top: 60px;
+}
+.portfolio-logo h2 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 40px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.portfolio-logo p {
+  font-size: var(--p-size);
+  color: #fff;
+  line-height: var(--p-lh);
+  font-weight: var(--p-fw);
+  font-family: "Mulish", sans-serif;
+}
+.content-card-page {
+  padding-top: 60px;
+}
+.card-page-logo h2 {
+  font-weight: var(--h-fw);
+  font-family: "Oswald", sans-serif;
+  font-size: var(--h-size);
+  line-height: var(--h-lh);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.card-page-logo p {
+  font-size: --p-size;
+  line-height: var(--p-lh);
+  font-family: "Mulish", sans-serif;
+}
+.card {
+  width: 320px;
+  min-height: 500px;
+  border: 1px solid #222222;
+  padding: 24px;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 60px;
+}
+.card h4 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.card ul {
+  list-style-type: square;
+  margin-left: 18px;
+}
+.card li {
+  font-weight: 400;
+  font-family: "Mulish", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+}
+.price {
+  font-weight: 400;
+  font-family: var(--h-ff);
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  margin-top: 12px;
+}
+.description {
+  font-family: "Mulish", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 20px;
+  margin-top: auto;
+  margin-bottom: 12px;
+}
+.card button {
+  width: 100%;
+  height: 60px;
+  background-color: #222222;
+  border: 1px solid #222222;
+  color: #fff;
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.card-flex {
+  display: flex;
+  gap: 40px;
+}
+.content-question {
+  min-height: 724px;
+  background-color: #222222;
+  padding-top: 60px;
+}
+.left-side h2 {
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 40px;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+  color: #fff;
+}
+.question-flex {
+  display: flex;
+  justify-content: space-between;
+}
+.left-side p {
+  font-weight: 400;
+  font-family: "Mulish", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+  margin-top: 12px;
+}
+.right-side h3 {
+  font-family: "Oswald", sans-serif;
+  font-weight: 400;
+  color: #fff;
+  font-size: 20px;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+.question-desc {
+  font-weight: 400;
+  font-family: "Mulish", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fff;
+  margin-top: 12px;
+  margin-bottom: 20px;
+}
+.question {
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+  font-size: 20px;
+  line-height: 28px;
+  color: #fff;
+  border-top: 1px solid #fff;
+  padding: 18px 0;
+}
+.question:last-child {
+  border-bottom: 1px solid #fff;
+}
+.review {
+  min-height: 268px;
+  padding-top: 40px;
+}
+.review h2 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+  text-align: center;
+}
+.inputs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+.inputs input {
+  width: 380px;
+  height: 60px;
+  padding: 12px;
+  text-transform: uppercase;
+  font-family: "Oswald", sans-serif;
+}
+.inputs button {
+  width: 200px;
+  height: 60px;
+  color: #fff;
+  text-transform: uppercase;
+  background-color: #222222;
+  font-family: "Oswald", sans-serif;
+  border:1px solid #222222;
+  cursor: pointer;
+}
+.social{
+  min-height: 100px;
+  background-color: #222222;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  align-items:center;
+  margin-top: 20px;
+}
+.social p{
+  color:#fff;
+  font-family: "Oswald", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+}
